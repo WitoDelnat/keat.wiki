@@ -1,4 +1,4 @@
-Enabling feature flags for a percentage of users unlocks canary and A/B testing. Your engineers can release a feature to a small audience to gain confidence in your stability and scalability. Your product managers can exploit it for data-driven discovery of the unspoken preferences of users.
+_Enabling feature flags for a percentage of users unlocks canary and A/B testing. Your engineers can release a feature to a small audience to gain confidence in your stability and scalability, while your product managers can exploit it for data-driven discovery of the unspoken preferences of users._
 
 Keat's predefined audiences make it easy to get started:
 
@@ -36,4 +36,4 @@ For example, rewriting a complex SQL query is an excellent candidate for dark au
 
 ## Implementation details
 
-Sticky audiences are implemented by hashing a user identifier and afterwards normalizing their value. The algorithm used to hash is MurmurHash3. The seed of this hashing algorithm is derived from the feature name to avoid that the same users always receive access first to new features.
+Sticky audiences are implemented by hashing a user identifier and afterwards normalizing their value. The algorithm used to hash is [MurmurHash3](https://en.wikipedia.org/wiki/MurmurHash). The seed of this hashing algorithm is derived from the feature name to avoid that the same users always receive access first to new features.
