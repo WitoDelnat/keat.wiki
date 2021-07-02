@@ -16,8 +16,6 @@ keat.isEnabled("recommendations", user.id); // true for 10% of users
 ```
 
 The following table list all available audiences.
-The difference between dark and sticky is whether a user receives a consistent experience.
-For example, rewriting a complex SQL query is an excellent candidate for dark audiences as it evaluate faster and doesn't require a reference to the user. A feature which is visible to a user on the other hand should in general always be sticky.
 
 | Name      | Includes         |
 | --------- | ---------------- |
@@ -33,6 +31,10 @@ For example, rewriting a complex SQL query is an excellent candidate for dark au
 | sticky-md | 25% of users     |
 | sticky-lg | 50% of users     |
 | sticky-xl | 75% of users     |
+
+The difference between dark and sticky is whether a user receives a consistent experience.
+
+For example, rewriting a complex SQL query is an excellent candidate for dark audiences as it evaluate faster and doesn't require a reference to the user. A feature which is visible to a user on the other hand should in general always be sticky.
 
 ## Implementation details
 
