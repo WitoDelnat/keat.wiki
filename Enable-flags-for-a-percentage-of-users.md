@@ -1,4 +1,4 @@
-_Enabling feature flags for a percentage of users unlocks canary and A/B testing. Your engineers can release a feature to a small audience to gain confidence in your stability and scalability, while your product managers can exploit it for data-driven discovery of the unspoken preferences of users._
+_Enabling feature flags for a percentage of users unlocks canary and A/B testing. Your engineers can release a feature to a small audience to gain confidence in stability and scalability, while your product managers can exploit it for data-driven discovery of the unspoken preferences of users._
 
 Keat's predefined audiences make it easy to get started:
 
