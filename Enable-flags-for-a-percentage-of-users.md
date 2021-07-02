@@ -15,7 +15,7 @@ const user = { id: "40581df8-1790-441c-85fd-81f41a3c9be8" };
 keat.isEnabled("recommendations", user.id); // true for 10% of users
 ```
 
-The following table list all available audiences.
+The following table lists all available audiences.
 
 | Name      | Includes         |
 | --------- | ---------------- |
