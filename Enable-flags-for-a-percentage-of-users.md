@@ -34,7 +34,7 @@ The following table lists all available audiences:
 
 The difference between dark and sticky is whether a user receives a consistent experience.
 
-For example, rewriting a complex SQL query is an excellent candidate for dark audiences as it evaluate faster and doesn't require a reference to the user. A feature which is visible to a user on the other hand should in general always be sticky.
+For example, rewriting a complex SQL query is an excellent candidate for dark audiences as it evaluates faster and doesn't require a reference to the user. A feature which is visible to a user on the other hand should in general always be sticky.
 
 ## Implementation details
 
