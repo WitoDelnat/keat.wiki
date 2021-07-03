@@ -29,7 +29,7 @@ const keat = Keat.create({
 
 Afterwards you start using your feature flags:
 
-```
+```typescript
 const user = {
   id: "40581df8-1790-441c-85fd-81f41a3c9be8",
   email: "john.doe@example.com",
