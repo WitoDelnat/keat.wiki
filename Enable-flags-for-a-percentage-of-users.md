@@ -36,7 +36,7 @@ The difference between dark and sticky is whether a user receives a consistent e
 
 For example, rewriting a complex SQL query is an excellent candidate for dark audiences as it evaluates faster and doesn't require a reference to the user. A feature which is visible to a user on the other hand should in general always be sticky.
 
-## Implementation details
+## Sticky audiences and user declaration merging
 
 Sticky audiences are implemented by hashing a user's identifier and afterwards normalizing the result. The algorithm used to hash is [MurmurHash3](https://en.wikipedia.org/wiki/MurmurHash). The seed of this hashing algorithm is derived from the feature name to avoid that the same users always receive access first to new features.
 
