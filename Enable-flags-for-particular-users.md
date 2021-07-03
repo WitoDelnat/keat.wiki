@@ -43,4 +43,4 @@ keat.isEnabled("chatbot", user); // true for your colleagues and beta users
 ## Implementation details
 The code block in which you define your user model is a TypeScript technique called declaration merging. Long story short, it tells TypeScript to override the User type. Once defined it will change from the default `string` to your definition to ensure at compile time that you made no mistakes.
 
-Be sure to check [sticky audiences and user declaration merging](https://github.com/WitoDelnat/keat/wiki/Enable-flags-for-a-percentage-of-users#sticky-audiences-and-user-declaration-merging) when you want to enable flags for both particular and a percentage of users.
+Be sure to check [sticky audiences and user declaration merging](https://github.com/WitoDelnat/keat/wiki/Enable-flags-for-a-percentage-of-users#sticky-audiences-and-user-declaration-merging) when you want to enable flags for both particular and a percentage of users, as this might require some additional configuration.
