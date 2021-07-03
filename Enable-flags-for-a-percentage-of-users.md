@@ -38,4 +38,34 @@ For example, rewriting a complex SQL query is an excellent candidate for dark au
 
 ## Implementation details
 
-Sticky audiences are implemented by hashing a user identifier and afterwards normalizing their value. The algorithm used to hash is [MurmurHash3](https://en.wikipedia.org/wiki/MurmurHash). The seed of this hashing algorithm is derived from the feature name to avoid that the same users always receive access first to new features.
+Sticky audiences are implemented by hashing a user's identifier and afterwards normalizing the result. The algorithm used to hash is [MurmurHash3](https://en.wikipedia.org/wiki/MurmurHash). The seed of this hashing algorithm is derived from the feature name to avoid that the same users always receive access first to new features.
+
+It's important to configure the property that identifies your custom user.
+
+For example, you would use ID tokens as follows:
+
+```typescript
+import { Keat } from "keat";
+
+declare module "keat" {
+  interface KeatNode {
+    user: {
+      sub: string;
+      name: string;
+      email: string;
+      customClaim: string;
+    };
+  }
+}
+
+const keat = Keat.create({
+  features: {
+    recommendations: "sticky-xs",
+  },
+  userConfig: {
+    idKey: "sub",
+  },
+});
+```
+
+This identifier defaults to `"id"`, in which case you can omit this configuration.
