@@ -62,7 +62,7 @@ This technique can be used with Firebase Remote Config, an AWS S3 bucket or as s
 
 The expected response is a record which maps feature names to their updated audience.
 
-To illustrate, this is the server response when you want to increase the reach of _recommendations_:
+To illustrate, this server response would increase the reach of _recommendations_:
 
 ```json
 {
