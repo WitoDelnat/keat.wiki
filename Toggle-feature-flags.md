@@ -1,6 +1,6 @@
 **Toggling a feature** allows us to enable or disable it. It's the bread and butter of feature management tools and in Keat it comes down to increasing or decreasing the reach of your audience.
 
-Generally you'll make a trade-off between propagation speed and operational complexity.
+Generally you'll make a trade-off between propagation speed and operational simplicity.
 
 ## Using environment variables
 
@@ -35,7 +35,7 @@ ENABLE_RECOMMENDATIONS_TO=staff,beta,sticky-md
 
 ## Using remote configuration
 
-_Remote configuration favours propagation speed over operational complexity._
+_Remote configuration favours propagation speed over operational simplicity._
 
 You can integrate with your remote configuration tool like this:
 
