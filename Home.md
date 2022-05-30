@@ -11,9 +11,3 @@ With progressive delivery you start with manual tests in production, continue wi
 ### You want to gather the preferences of your users
 
 Gather the unspoken preferences of your users with A/B testing or get started with early previews to gather feedback of your dedicated users to show that you value their opinion.
-
-## Let Keat help you
-
-- [Enable flags for particular users](https://github.com/WitoDelnat/keat/wiki/Enable-flags-for-particular-users)
-- [Enable flags for a percentage of users](https://github.com/WitoDelnat/keat/wiki/Enable-flags-for-a-percentage-of-users)
-- [Toggle feature flags](https://github.com/WitoDelnat/keat/wiki/Toggle-feature-flags)
